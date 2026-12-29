@@ -19,12 +19,12 @@
     "bench": "bun run scripts/bench.ts"
   },
   "dependencies": {
-    "effect": "4.2.1"
+    "effect": "4.2.2"
   },
   "devDependencies": {
-    "@oxlint/plugins": "1.98.0",
+    "@oxlint/plugins": "1.99.0",
     "@types/bun": "1.5.0",
-    "oxlint": "1.98.0",
+    "oxlint": "1.99.0",
     "typescript": "7.1.2"
   }
 }
